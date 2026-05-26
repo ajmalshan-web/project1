@@ -1,0 +1,535 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Portfolio</title>
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<button id="topBtn">↑</button>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+  <div class="blur blur-1"></div>
+
+<div class="blur blur-2"></div>
+  <!-- Navbar -->
+
+<header class="navbar">
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+  <div class="logo">
+    AJMAL.
+  </div>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="theme-toggle">
+    <span id="theme-icon">🌙</span>
+  </div>
+
+</header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+      <h2>Hello, I'm</h2>
+      <h1>Your Name</h1>
+
+      <h3 class="typing-text"></h3>
+
+      <p>
+        I create responsive websites, modern designs,
+        and digital solutions that help businesses grow.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn">View Projects</a>
+
+        <a href="#contact" class="btn secondary">
+            Contact Me
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+
+  <div class="glass-card">
+
+    <div class="card-top">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="code-preview">
+
+<pre>
+const developer = {
+
+  name: "Ajmal Shan",
+
+  skills: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Django"
+  ],
+
+  passion:
+  "Building premium web experiences"
+
+}
+</pre>
+
+    </div>
+
+  </div>
+
+</div>
+
+  </section>
+
+  <!-- Skills Preview -->
+  <section class="skills" id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skill-cards">
+
+      <div class="card fade-in">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript, Bootstrap, Python, Django</p>
+      </div>
+
+      <div class="card fade-in">
+        <h3>Graphic Design</h3>
+        <p>Photoshop, CorelDRAW, Logo & Poster Design</p>
+      </div>
+
+      <div class="card fade-in">
+        <h3>Digital Marketing</h3>
+        <p>SEO, Social Media Marketing, Email Marketing</p>
+      </div>
+
+      <div class="card fade-in">
+        <h3>MS Office</h3>
+        <p>Word, Excel, PowerPoint, Pivot Tables, Data Analysis</p>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- About Section -->
+
+<section class="about" id="about">
+
+  <div class="about-image">
+    <img src="https://via.placeholder.com/350" alt="About Image">
+  </div>
+
+  <div class="about-text">
+
+    <h2>About Me</h2>
+
+    <p>
+      I am a passionate and dedicated digital professional with skills in
+      web development, graphic designing, digital marketing, business
+      administration, and office productivity tools.
+    </p>
+
+    <p>
+      I enjoy building responsive websites, creating creative designs,
+      and helping businesses improve their digital presence through
+      modern technology and marketing solutions.
+    </p>
+
+    <p>
+      My goal is to continuously learn new technologies and deliver
+      high-quality digital solutions that solve real-world problems.
+    </p>
+
+    <div class="about-info">
+
+      <div class="info-box">
+        <h3>Experience</h3>
+        <p>Fresher / Beginner</p>
+      </div>
+
+      <div class="info-box">
+        <h3>Projects</h3>
+        <p>Web & Design Projects</p>
+      </div>
+
+      <div class="info-box">
+        <h3>Specialization</h3>
+        <p>Web + Design + Marketing</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- Projects Section -->
+
+<section class="projects" id="projects">
+
+  <h2>My Projects</h2>
+
+  <!-- Filter Buttons -->
+
+<div class="filter-buttons">
+
+    <button class="filter-btn active" data-filter="all">
+        All
+    </button>
+
+    <button class="filter-btn" data-filter="web">
+        Web Dev
+    </button>
+
+    <button class="filter-btn" data-filter="design">
+        Design
+    </button>
+
+    <button class="filter-btn" data-filter="marketing">
+        Marketing
+    </button>
+
+</div>
+
+  <div class="project-container">
+
+    <!-- Project Card 1 -->
+
+    <div class="project-card" data-category="web">
+
+      <img src="https://via.placeholder.com/500x300" alt="Project Image">
+
+      <div class="project-content">
+
+        <h3>Portfolio Website</h3>
+
+        <p>
+          A modern responsive personal portfolio website built using
+          HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="tech-stack">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="project-buttons">
+          <a href="#">Live Demo</a>
+          <a href="#">GitHub</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Project Card 2 -->
+
+    <div class="project-card fade-in" data-category="design">
+
+      <img src="https://via.placeholder.com/500x300" alt="Project Image">
+
+      <div class="project-content">
+
+        <h3>Business Landing Page</h3>
+
+        <p>
+          Responsive business website with modern UI design and mobile optimization.
+        </p>
+
+        <div class="tech-stack">
+          <span>Bootstrap</span>
+          <span>CSS</span>
+          <span>Responsive UI</span>
+        </div>
+
+        <div class="project-buttons">
+          <a href="#">Live Demo</a>
+          <a href="#">GitHub</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Project Card 3 -->
+
+    <div class="project-card fade-in" data-category="design">
+
+      <img src="https://via.placeholder.com/500x300" alt="Project Image">
+
+      <div class="project-content">
+
+        <h3>Graphic Design Collection</h3>
+
+        <p>
+          Collection of logo designs, posters, banners, and social media creatives.
+        </p>
+
+        <div class="tech-stack">
+          <span>Photoshop</span>
+          <span>CorelDRAW</span>
+          <span>Design</span>
+        </div>
+
+        <div class="project-buttons">
+          <a href="#">View Designs</a>
+          <a href="#">Behance</a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- Services Section -->
+
+<section class="services" id="services">
+
+  <h2>My Services</h2>
+
+  <div class="services-container">
+
+    <!-- Service 1 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">🌐</div>
+
+      <h3>Web Development</h3>
+
+      <p>
+        Responsive and modern websites using HTML, CSS,
+        JavaScript, Bootstrap, and Django.
+      </p>
+
+    </div>
+
+    <!-- Service 2 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">🎨</div>
+
+      <h3>Graphic Design</h3>
+
+      <p>
+        Professional logo design, posters, banners,
+        and social media creatives.
+      </p>
+
+    </div>
+
+    <!-- Service 3 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">📈</div>
+
+      <h3>Digital Marketing</h3>
+
+      <p>
+        SEO basics, social media marketing,
+        content creation, and online branding.
+      </p>
+
+    </div>
+
+    <!-- Service 4 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">📊</div>
+
+      <h3>MS Office Solutions</h3>
+
+      <p>
+        Excel reports, PowerPoint presentations,
+        Word formatting, and office productivity solutions.
+      </p>
+
+    </div>
+
+    <!-- Service 5 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">🧾</div>
+
+      <h3>Tally & GST</h3>
+
+      <p>
+        Accounting support using Tally Prime,
+        GST basics, and financial data management.
+      </p>
+
+    </div>
+
+    <!-- Service 6 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">💼</div>
+
+      <h3>Business Support</h3>
+
+      <p>
+        Office management, customer relationship,
+        business communication, and administration support.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- Contact Section -->
+
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    {% if messages %}
+
+        {% for message in messages %}
+
+            <div class="success-message" id="successMessage">
+                {{ message }}
+            </div>
+            
+
+        {% endfor %}
+
+    {% endif %}
+
+    <div class="contact-container">
+
+        <!-- Contact Info -->
+
+        <div class="contact-info">
+
+            <h3>Let's Work Together</h3>
+
+            <p>
+                Feel free to contact me for web development,
+                graphic design, digital marketing, or business-related work.
+            </p>
+
+            <div class="info-item">
+                <span>📧</span>
+                <p>yourmail@example.com</p>
+            </div>
+
+            <div class="info-item">
+                <span>📱</span>
+                <p>+91 9876543210</p>
+            </div>
+
+            <div class="info-item">
+                <span>📍</span>
+                <p>Kochi, Kerala</p>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <form class="contact-form" method="POST">
+
+            {% csrf_token %}
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+
+            <input type="text"
+                   name="subject"
+                   placeholder="Subject">
+
+            <textarea name="message"
+                      rows="6"
+                      placeholder="Your Message"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+  <h3>Your Name</h3>
+
+  <p>
+    Web Developer • Graphic Designer • Digital Marketer
+  </p>
+
+  <div class="social-links">
+
+    <a href="#">GitHub</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">Instagram</a>
+
+  </div>
+
+  <p class="copyright">
+    © 2026 All Rights Reserved
+  </p>
+
+</footer>
+
+</body>
+</html>
